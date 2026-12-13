@@ -1,0 +1,20 @@
+{
+  "name": "equals",
+  "package": "equals",
+  "version": "1.0.0",
+  "title": "مكتبة equals للغة APL",
+  "description": "مكتبة equals للغة APL. كلمات عربية للغة APL تلف حزمة equals.",
+  "entry": "equals_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "equals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "equals"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-equals"
+}
